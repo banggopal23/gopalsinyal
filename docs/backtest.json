@@ -2,10 +2,10 @@
  "ready": true,
  "version": 2,
  "period": [
-  "2017-09-20",
-  "2026-12-02"
+  "2017-09-21",
+  "2026-12-03"
  ],
- "split_date": "2023-02-13",
+ "split_date": "2023-02-14",
  "fees": {
   "buy": 0.0015,
   "sell": 0.0025
@@ -53,16 +53,16 @@
  },
  "by_threshold": {
   "60": {
-   "n": 1804,
-   "win_rate": 35.3,
-   "avg_win": 7.19,
+   "n": 1795,
+   "win_rate": 35.4,
+   "avg_win": 7.2,
    "avg_loss": -5.14,
-   "expectancy": -0.79,
+   "expectancy": -0.78,
    "avg_R": -0.16,
-   "profit_factor": 0.76,
-   "max_drawdown": -96.7,
+   "profit_factor": 0.77,
+   "max_drawdown": -96.6,
    "avg_hold": 11.9,
-   "total_return_1pct": -95.2
+   "total_return_1pct": -94.7
   },
   "70": {
    "n": 345,
@@ -90,36 +90,36 @@
   }
  },
  "diagnosis": {
-  "n": 1804,
+  "n": 1795,
   "komponen": [
    {
     "name": "Tren naik",
     "tinggi": {
-     "n": 1688,
-     "win_rate": 35.4,
-     "expectancy": -0.77,
-     "profit_factor": 0.77
+     "n": 1680,
+     "win_rate": 35.5,
+     "expectancy": -0.75,
+     "profit_factor": 0.78
     },
     "rendah": {
-     "n": 116,
-     "win_rate": 32.8,
-     "expectancy": -1.19,
-     "profit_factor": 0.61
+     "n": 115,
+     "win_rate": 33.0,
+     "expectancy": -1.14,
+     "profit_factor": 0.63
     }
    },
    {
     "name": "Akumulasi",
     "tinggi": {
-     "n": 1107,
+     "n": 1102,
      "win_rate": 33.9,
      "expectancy": -0.92,
      "profit_factor": 0.73
     },
     "rendah": {
-     "n": 697,
-     "win_rate": 37.4,
-     "expectancy": -0.59,
-     "profit_factor": 0.82
+     "n": 693,
+     "win_rate": 37.7,
+     "expectancy": -0.56,
+     "profit_factor": 0.83
     }
    },
    {
@@ -131,54 +131,54 @@
      "profit_factor": 1.05
     },
     "rendah": {
-     "n": 1801,
-     "win_rate": 35.3,
-     "expectancy": -0.79,
-     "profit_factor": 0.76
+     "n": 1792,
+     "win_rate": 35.4,
+     "expectancy": -0.78,
+     "profit_factor": 0.77
     }
    },
    {
     "name": "Dekat support",
     "tinggi": {
-     "n": 1327,
-     "win_rate": 36.0,
-     "expectancy": -0.65,
-     "profit_factor": 0.8
+     "n": 1321,
+     "win_rate": 36.3,
+     "expectancy": -0.62,
+     "profit_factor": 0.81
     },
     "rendah": {
-     "n": 477,
-     "win_rate": 33.1,
-     "expectancy": -1.18,
+     "n": 474,
+     "win_rate": 32.9,
+     "expectancy": -1.2,
      "profit_factor": 0.67
     }
    },
    {
     "name": "Momentum",
     "tinggi": {
-     "n": 692,
-     "win_rate": 35.4,
-     "expectancy": -0.88,
-     "profit_factor": 0.73
+     "n": 689,
+     "win_rate": 35.6,
+     "expectancy": -0.86,
+     "profit_factor": 0.74
     },
     "rendah": {
-     "n": 1112,
-     "win_rate": 35.2,
-     "expectancy": -0.74,
+     "n": 1106,
+     "win_rate": 35.3,
+     "expectancy": -0.73,
      "profit_factor": 0.78
     }
    },
    {
     "name": "Likuiditas",
     "tinggi": {
-     "n": 1561,
-     "win_rate": 35.3,
-     "expectancy": -0.79,
+     "n": 1554,
+     "win_rate": 35.4,
+     "expectancy": -0.78,
      "profit_factor": 0.76
     },
     "rendah": {
-     "n": 243,
-     "win_rate": 35.0,
-     "expectancy": -0.79,
+     "n": 241,
+     "win_rate": 35.3,
+     "expectancy": -0.76,
      "profit_factor": 0.78
     }
    }
@@ -186,40 +186,40 @@
   "sl": [
    {
     "label": "SL sempit (sampai 4%)",
-    "n": 362,
-    "win_rate": 36.7,
-    "expectancy": -0.56,
-    "profit_factor": 0.76
+    "n": 361,
+    "win_rate": 37.1,
+    "expectancy": -0.52,
+    "profit_factor": 0.78
    },
    {
     "label": "SL sedang (4-5%)",
-    "n": 396,
-    "win_rate": 36.6,
-    "expectancy": -0.54,
+    "n": 390,
+    "win_rate": 36.7,
+    "expectancy": -0.53,
     "profit_factor": 0.82
    },
    {
     "label": "SL lebar (di atas 5%)",
-    "n": 1046,
-    "win_rate": 34.2,
-    "expectancy": -0.97,
-    "profit_factor": 0.74
+    "n": 1044,
+    "win_rate": 34.3,
+    "expectancy": -0.96,
+    "profit_factor": 0.75
    }
   ],
   "pasar": [
    {
     "label": "Pasar lemah (<40% saham di atas EMA 50)",
-    "n": 741,
-    "win_rate": 36.6,
-    "expectancy": -0.64,
+    "n": 740,
+    "win_rate": 36.5,
+    "expectancy": -0.66,
     "profit_factor": 0.8
    },
    {
     "label": "Pasar sedang (40-60%)",
-    "n": 789,
-    "win_rate": 34.3,
-    "expectancy": -1.0,
-    "profit_factor": 0.7
+    "n": 781,
+    "win_rate": 34.7,
+    "expectancy": -0.95,
+    "profit_factor": 0.72
    },
    {
     "label": "Pasar kuat (>60%)",
@@ -232,17 +232,17 @@
   "tahun": [
    {
     "label": "2017",
-    "n": 70,
-    "win_rate": 50.0,
-    "expectancy": 1.1,
-    "profit_factor": 1.49
+    "n": 60,
+    "win_rate": 56.7,
+    "expectancy": 1.97,
+    "profit_factor": 2.0
    },
    {
     "label": "2018",
-    "n": 149,
-    "win_rate": 36.2,
-    "expectancy": -0.38,
-    "profit_factor": 0.88
+    "n": 150,
+    "win_rate": 36.0,
+    "expectancy": -0.41,
+    "profit_factor": 0.87
    },
    {
     "label": "2019",
@@ -304,27 +304,27 @@
   "hasil": [
    {
     "label": "TP2",
-    "n": 184,
-    "share": 10.2,
-    "avg": 12.01
+    "n": 185,
+    "share": 10.3,
+    "avg": 11.99
    },
    {
     "label": "TP1",
     "n": 219,
-    "share": 12.1,
+    "share": 12.2,
     "avg": 7.23
    },
    {
     "label": "SL",
-    "n": 1017,
-    "share": 56.4,
+    "n": 1011,
+    "share": 56.3,
     "avg": -5.59
    },
    {
     "label": "Kedaluwarsa",
-    "n": 384,
-    "share": 21.3,
-    "avg": 1.2
+    "n": 380,
+    "share": 21.2,
+    "avg": 1.21
    }
   ]
  },
