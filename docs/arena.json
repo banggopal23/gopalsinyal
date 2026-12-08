@@ -879,7 +879,7 @@
    "summary": {
     "n_selesai": 11,
     "n_berjalan": 4,
-    "n_menunggu": 3,
+    "n_menunggu": 4,
     "win_rate": 54.5,
     "avg": 5.64,
     "pf": 2.14
@@ -1850,13 +1850,27 @@
       "days": 10
      },
      "prob": 0.544
+    },
+    {
+     "k": "JPFA",
+     "nm": "Japfa Comfeed Indonesia",
+     "sig": "2026-12-07",
+     "plan": {
+      "entry": 1405.0,
+      "sl": 1290.0,
+      "tp1": 1575.0,
+      "tp2": 1575.0,
+      "risk": 115.0,
+      "days": 10
+     },
+     "prob": 0.545
     }
    ],
    "today": [
     {
      "k": "MTEL",
      "nm": "Dayamitra Telekomunikasi",
-     "prob": 0.644,
+     "prob": 0.603,
      "plan": {
       "entry": 252.0,
       "sl": 220.0,
@@ -1869,7 +1883,7 @@
     {
      "k": "BRPT",
      "nm": "Barito Pacific",
-     "prob": 0.567,
+     "prob": 0.559,
      "plan": {
       "entry": 695.0,
       "sl": 550.0,
@@ -1880,20 +1894,27 @@
      }
     },
     {
-     "k": "PANI",
-     "nm": "PANI",
-     "prob": 0.544,
+     "k": "JPFA",
+     "nm": "Japfa Comfeed Indonesia",
+     "prob": 0.545,
      "plan": {
-      "entry": 3000.0,
-      "sl": 2650.0,
-      "tp1": 3530.0,
-      "tp2": 3530.0,
-      "risk": 350.0,
+      "entry": 1405.0,
+      "sl": 1290.0,
+      "tp1": 1575.0,
+      "tp2": 1575.0,
+      "risk": 115.0,
       "days": 10
      }
     }
    ],
    "trades": [
+    {
+     "k": "JPFA",
+     "nm": "Japfa Comfeed Indonesia",
+     "sig": "2026-12-07",
+     "prob": 0.545,
+     "status": "menunggu"
+    },
     {
      "k": "PANI",
      "nm": "PANI",
@@ -1976,13 +1997,6 @@
      "nm": "Elang Mahkota Teknologi",
      "sig": "2026-12-02",
      "prob": 0.542,
-     "status": "dilewati"
-    },
-    {
-     "k": "MTEL",
-     "nm": "Dayamitra Telekomunikasi",
-     "sig": "2026-12-02",
-     "prob": 0.602,
      "status": "dilewati"
     }
    ],
