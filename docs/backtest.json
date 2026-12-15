@@ -2,10 +2,10 @@
  "ready": true,
  "version": 2,
  "period": [
-  "2017-09-28",
-  "2026-12-11"
+  "2017-10-02",
+  "2026-12-15"
  ],
- "split_date": "2023-02-21",
+ "split_date": "2023-02-23",
  "fees": {
   "buy": 0.0015,
   "sell": 0.0025
@@ -16,44 +16,44 @@
   "max_risk": 0.06
  },
  "overall": {
-  "n": 345,
-  "win_rate": 38.8,
+  "n": 346,
+  "win_rate": 38.7,
   "avg_win": 6.39,
   "avg_loss": -4.96,
-  "expectancy": -0.55,
+  "expectancy": -0.57,
   "avg_R": -0.13,
-  "profit_factor": 0.82,
-  "max_drawdown": -45.5,
+  "profit_factor": 0.81,
+  "max_drawdown": -46.1,
   "avg_hold": 12.2,
-  "total_return_1pct": -37.6
+  "total_return_1pct": -38.3
  },
  "in_sample": {
-  "n": 201,
-  "win_rate": 37.3,
+  "n": 202,
+  "win_rate": 37.1,
   "avg_win": 6.09,
-  "avg_loss": -4.87,
-  "expectancy": -0.78,
+  "avg_loss": -4.89,
+  "expectancy": -0.81,
   "avg_R": -0.16,
   "profit_factor": 0.74,
-  "max_drawdown": -37.2,
+  "max_drawdown": -38.1,
   "avg_hold": 12.1,
-  "total_return_1pct": -28.1
+  "total_return_1pct": -29.1
  },
  "out_of_sample": {
   "n": 144,
   "win_rate": 41.0,
   "avg_win": 6.77,
-  "avg_loss": -5.1,
+  "avg_loss": -5.08,
   "expectancy": -0.23,
   "avg_R": -0.09,
   "profit_factor": 0.92,
-  "max_drawdown": -16.8,
+  "max_drawdown": -17.7,
   "avg_hold": 12.3,
-  "total_return_1pct": -13.3
+  "total_return_1pct": -13.0
  },
  "by_threshold": {
   "60": {
-   "n": 1802,
+   "n": 1804,
    "win_rate": 35.3,
    "avg_win": 7.21,
    "avg_loss": -5.15,
@@ -65,16 +65,16 @@
    "total_return_1pct": -95.0
   },
   "70": {
-   "n": 345,
-   "win_rate": 38.8,
+   "n": 346,
+   "win_rate": 38.7,
    "avg_win": 6.39,
    "avg_loss": -4.96,
-   "expectancy": -0.55,
+   "expectancy": -0.57,
    "avg_R": -0.13,
-   "profit_factor": 0.82,
-   "max_drawdown": -45.5,
+   "profit_factor": 0.81,
+   "max_drawdown": -46.1,
    "avg_hold": 12.2,
-   "total_return_1pct": -37.6
+   "total_return_1pct": -38.3
   },
   "80": {
    "n": 2,
@@ -90,35 +90,35 @@
   }
  },
  "diagnosis": {
-  "n": 1802,
+  "n": 1804,
   "komponen": [
    {
     "name": "Tren naik",
     "tinggi": {
-     "n": 1686,
+     "n": 1687,
      "win_rate": 35.4,
-     "expectancy": -0.77,
+     "expectancy": -0.78,
      "profit_factor": 0.77
     },
     "rendah": {
-     "n": 116,
-     "win_rate": 33.6,
-     "expectancy": -1.04,
-     "profit_factor": 0.65
+     "n": 117,
+     "win_rate": 34.2,
+     "expectancy": -0.97,
+     "profit_factor": 0.68
     }
    },
    {
     "name": "Akumulasi",
     "tinggi": {
      "n": 1108,
-     "win_rate": 33.8,
-     "expectancy": -0.93,
+     "win_rate": 33.9,
+     "expectancy": -0.92,
      "profit_factor": 0.73
     },
     "rendah": {
-     "n": 694,
-     "win_rate": 37.6,
-     "expectancy": -0.56,
+     "n": 696,
+     "win_rate": 37.5,
+     "expectancy": -0.58,
      "profit_factor": 0.82
     }
    },
@@ -131,7 +131,7 @@
      "profit_factor": 1.05
     },
     "rendah": {
-     "n": 1799,
+     "n": 1801,
      "win_rate": 35.3,
      "expectancy": -0.79,
      "profit_factor": 0.76
@@ -140,45 +140,45 @@
    {
     "name": "Dekat support",
     "tinggi": {
-     "n": 1326,
-     "win_rate": 36.2,
-     "expectancy": -0.63,
+     "n": 1328,
+     "win_rate": 36.1,
+     "expectancy": -0.64,
      "profit_factor": 0.8
     },
     "rendah": {
      "n": 476,
-     "win_rate": 32.8,
-     "expectancy": -1.23,
-     "profit_factor": 0.66
+     "win_rate": 33.0,
+     "expectancy": -1.2,
+     "profit_factor": 0.67
     }
    },
    {
     "name": "Momentum",
     "tinggi": {
-     "n": 692,
-     "win_rate": 35.4,
-     "expectancy": -0.88,
+     "n": 693,
+     "win_rate": 35.5,
+     "expectancy": -0.87,
      "profit_factor": 0.74
     },
     "rendah": {
-     "n": 1110,
+     "n": 1111,
      "win_rate": 35.2,
-     "expectancy": -0.73,
+     "expectancy": -0.74,
      "profit_factor": 0.78
     }
    },
    {
     "name": "Likuiditas",
     "tinggi": {
-     "n": 1559,
-     "win_rate": 35.3,
+     "n": 1560,
+     "win_rate": 35.4,
      "expectancy": -0.79,
      "profit_factor": 0.76
     },
     "rendah": {
-     "n": 243,
-     "win_rate": 35.0,
-     "expectancy": -0.79,
+     "n": 244,
+     "win_rate": 34.8,
+     "expectancy": -0.81,
      "profit_factor": 0.77
     }
    }
@@ -200,7 +200,7 @@
    },
    {
     "label": "SL lebar (di atas 5%)",
-    "n": 1050,
+    "n": 1052,
     "win_rate": 34.2,
     "expectancy": -0.97,
     "profit_factor": 0.74
@@ -209,14 +209,14 @@
   "pasar": [
    {
     "label": "Pasar lemah (<40% saham di atas EMA 50)",
-    "n": 746,
+    "n": 749,
     "win_rate": 36.3,
-    "expectancy": -0.68,
+    "expectancy": -0.69,
     "profit_factor": 0.79
    },
    {
     "label": "Pasar sedang (40-60%)",
-    "n": 782,
+    "n": 781,
     "win_rate": 34.7,
     "expectancy": -0.95,
     "profit_factor": 0.72
@@ -234,8 +234,8 @@
     "label": "2017",
     "n": 61,
     "win_rate": 55.7,
-    "expectancy": 1.86,
-    "profit_factor": 1.92
+    "expectancy": 1.84,
+    "profit_factor": 1.91
    },
    {
     "label": "2018",
@@ -295,10 +295,10 @@
    },
    {
     "label": "2026",
-    "n": 111,
-    "win_rate": 27.9,
-    "expectancy": -2.24,
-    "profit_factor": 0.49
+    "n": 113,
+    "win_rate": 28.3,
+    "expectancy": -2.21,
+    "profit_factor": 0.5
    }
   ],
   "hasil": [
@@ -310,13 +310,13 @@
    },
    {
     "label": "TP1",
-    "n": 219,
+    "n": 220,
     "share": 12.2,
     "avg": 7.23
    },
    {
     "label": "SL",
-    "n": 1017,
+    "n": 1018,
     "share": 56.4,
     "avg": -5.6
    },
@@ -329,6 +329,12 @@
   ]
  },
  "recent": [
+  {
+   "k": "GGRM",
+   "tgl": "2026-12-15",
+   "hasil": "SL",
+   "pct": -6.0
+  },
   {
    "k": "AALI",
    "tgl": "2026-11-24",
@@ -472,12 +478,6 @@
    "tgl": "2026-01-08",
    "hasil": "Kedaluwarsa",
    "pct": 6.1
-  },
-  {
-   "k": "BREN",
-   "tgl": "2026-01-05",
-   "hasil": "Kedaluwarsa",
-   "pct": -0.7
   }
  ],
  "demo": false
