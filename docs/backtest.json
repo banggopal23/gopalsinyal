@@ -3,9 +3,9 @@
  "version": 2,
  "period": [
   "2017-10-04",
-  "2026-12-17"
+  "2026-12-18"
  ],
- "split_date": "2023-02-27",
+ "split_date": "2023-02-28",
  "fees": {
   "buy": 0.0015,
   "sell": 0.0025
@@ -110,14 +110,14 @@
    {
     "name": "Akumulasi",
     "tinggi": {
-     "n": 1110,
+     "n": 1109,
      "win_rate": 33.9,
-     "expectancy": -0.93,
+     "expectancy": -0.92,
      "profit_factor": 0.73
     },
     "rendah": {
-     "n": 696,
-     "win_rate": 37.5,
+     "n": 697,
+     "win_rate": 37.4,
      "expectancy": -0.58,
      "profit_factor": 0.82
     }
@@ -133,7 +133,7 @@
     "rendah": {
      "n": 1803,
      "win_rate": 35.3,
-     "expectancy": -0.8,
+     "expectancy": -0.79,
      "profit_factor": 0.76
     }
    },
@@ -157,7 +157,7 @@
     "tinggi": {
      "n": 694,
      "win_rate": 35.4,
-     "expectancy": -0.88,
+     "expectancy": -0.87,
      "profit_factor": 0.74
     },
     "rendah": {
@@ -202,7 +202,7 @@
     "label": "SL lebar (di atas 5%)",
     "n": 1053,
     "win_rate": 34.2,
-    "expectancy": -0.98,
+    "expectancy": -0.97,
     "profit_factor": 0.74
    }
   ],
@@ -297,7 +297,7 @@
     "label": "2026",
     "n": 115,
     "win_rate": 27.8,
-    "expectancy": -2.27,
+    "expectancy": -2.24,
     "profit_factor": 0.49
    }
   ],
@@ -316,15 +316,15 @@
    },
    {
     "label": "SL",
-    "n": 1020,
-    "share": 56.5,
+    "n": 1019,
+    "share": 56.4,
     "avg": -5.6
    },
    {
     "label": "Kedaluwarsa",
-    "n": 381,
-    "share": 21.1,
-    "avg": 1.23
+    "n": 382,
+    "share": 21.2,
+    "avg": 1.22
    }
   ]
  },

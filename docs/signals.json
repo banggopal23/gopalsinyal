@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17 23:07 WIB",
- "last_data_date": "2026-12-17",
+ "generated": "2026-12-18 23:01 WIB",
+ "last_data_date": "2026-12-18",
  "demo": false,
  "scanned": 382,
- "passed_filter": 37,
+ "passed_filter": 39,
  "min_score": 70,
  "valid_days": 20,
  "stocks": [],
  "market": {
-  "date": "2026-12-17",
-  "close": 5061.3,
+  "date": "2026-12-18",
+  "close": 5191.5,
   "above50": false,
   "above200": false
  }

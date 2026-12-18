@@ -4,10 +4,10 @@
   "min_selesai": 30,
   "min_pf": 1.3
  },
- "last_date": "2026-12-17",
+ "last_date": "2026-12-18",
  "market": {
-  "date": "2026-12-17",
-  "close": 5061.3,
+  "date": "2026-12-18",
+  "close": 5191.5,
   "above50": false,
   "above200": false
  },
@@ -81,7 +81,7 @@
    "summary": {
     "n_selesai": 5,
     "n_berjalan": 0,
-    "n_menunggu": 0,
+    "n_menunggu": 1,
     "win_rate": 40.0,
     "avg": -1.09,
     "pf": 0.47
@@ -229,10 +229,42 @@
       "risk": 240.0,
       "days": 10
      }
+    },
+    {
+     "k": "SGER",
+     "nm": "SGER",
+     "sig": "2026-12-18",
+     "plan": {
+      "entry": 570.0,
+      "sl": 510.0,
+      "tp1": 660.0,
+      "tp2": 660.0,
+      "risk": 60.0,
+      "days": 10
+     }
     }
    ],
-   "today": [],
+   "today": [
+    {
+     "k": "SGER",
+     "nm": "SGER",
+     "plan": {
+      "entry": 570.0,
+      "sl": 510.0,
+      "tp1": 660.0,
+      "tp2": 660.0,
+      "risk": 60.0,
+      "days": 10
+     }
+    }
+   ],
    "trades": [
+    {
+     "k": "SGER",
+     "nm": "SGER",
+     "sig": "2026-12-18",
+     "status": "menunggu"
+    },
     {
      "k": "BSSR",
      "nm": "BSSR",
@@ -352,7 +384,7 @@
    "short": "Momentum",
    "summary": {
     "n_selesai": 15,
-    "n_berjalan": 7,
+    "n_berjalan": 8,
     "n_menunggu": 1,
     "win_rate": 33.3,
     "avg": -3.75,
@@ -878,28 +910,52 @@
       "risk": 24.0,
       "days": 20
      }
+    },
+    {
+     "k": "INDF",
+     "nm": "Indofood Sukses Makmur",
+     "sig": "2026-12-18",
+     "plan": {
+      "entry": 7400.0,
+      "sl": 6875.0,
+      "tp1": 11100.0,
+      "tp2": 11100.0,
+      "risk": 525.0,
+      "days": 20
+     }
     }
    ],
    "today": [
     {
-     "k": "ACES",
-     "nm": "Aspirasi Hidup Indonesia",
+     "k": "INDF",
+     "nm": "Indofood Sukses Makmur",
      "plan": {
-      "entry": 372.0,
-      "sl": 348.0,
-      "tp1": 560.0,
-      "tp2": 560.0,
-      "risk": 24.0,
+      "entry": 7400.0,
+      "sl": 6875.0,
+      "tp1": 11100.0,
+      "tp2": 11100.0,
+      "risk": 525.0,
       "days": 20
      }
     }
    ],
    "trades": [
     {
+     "k": "INDF",
+     "nm": "Indofood Sukses Makmur",
+     "sig": "2026-12-18",
+     "status": "menunggu"
+    },
+    {
      "k": "ACES",
      "nm": "Aspirasi Hidup Indonesia",
      "sig": "2026-12-17",
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-18",
+     "fill": 372.0,
+     "tp1_hit": false,
+     "pct": 0.68,
+     "last": 376.0
     },
     {
      "k": "HMSP",
@@ -927,8 +983,8 @@
      "entry_date": "2026-12-16",
      "fill": 4760.0,
      "tp1_hit": false,
-     "pct": -2.5,
-     "last": 4660.0
+     "pct": -0.61,
+     "last": 4750.0
     },
     {
      "k": "DKFT",
@@ -961,8 +1017,8 @@
      "entry_date": "2026-12-10",
      "fill": 705.0,
      "tp1_hit": false,
-     "pct": -5.36,
-     "last": 670.0
+     "pct": -1.82,
+     "last": 695.0
     },
     {
      "k": "DKFT",
@@ -977,12 +1033,6 @@
      "nm": "Kalbe Farma",
      "sig": "2026-12-02",
      "status": "dilewati"
-    },
-    {
-     "k": "PTBA",
-     "nm": "Bukit Asam",
-     "sig": "2026-12-01",
-     "status": "dilewati"
     }
    ],
    "verdict": "data"
@@ -992,12 +1042,12 @@
    "desc": "Model belajar dari riwayat harga dan dilatih ulang tiap hari; memilih 3 saham dengan peluang tertinggi.",
    "short": "AI",
    "summary": {
-    "n_selesai": 16,
-    "n_berjalan": 6,
+    "n_selesai": 20,
+    "n_berjalan": 2,
     "n_menunggu": 3,
-    "win_rate": 43.8,
-    "avg": 0.91,
-    "pf": 1.14
+    "win_rate": 35.0,
+    "avg": -1.32,
+    "pf": 0.82
    },
    "log": [
     {
@@ -2231,45 +2281,87 @@
       "days": 10
      },
      "prob": 0.565
-    }
-   ],
-   "today": [
-    {
-     "k": "MTEL",
-     "nm": "Dayamitra Telekomunikasi",
-     "prob": 0.612,
-     "plan": {
-      "entry": 224.0,
-      "sl": 197.0,
-      "tp1": 266.0,
-      "tp2": 266.0,
-      "risk": 27.0,
-      "days": 10
-     }
     },
     {
      "k": "PANI",
      "nm": "PANI",
-     "prob": 0.595,
+     "sig": "2026-12-18",
      "plan": {
-      "entry": 2300.0,
-      "sl": 1975.0,
-      "tp1": 2790.0,
-      "tp2": 2790.0,
-      "risk": 325.0,
+      "entry": 2260.0,
+      "sl": 1925.0,
+      "tp1": 2760.0,
+      "tp2": 2760.0,
+      "risk": 335.0,
+      "days": 10
+     },
+     "prob": 0.627
+    },
+    {
+     "k": "MTEL",
+     "nm": "Dayamitra Telekomunikasi",
+     "sig": "2026-12-18",
+     "plan": {
+      "entry": 210.0,
+      "sl": 182.0,
+      "tp1": 252.0,
+      "tp2": 252.0,
+      "risk": 28.0,
+      "days": 10
+     },
+     "prob": 0.601
+    },
+    {
+     "k": "JPFA",
+     "nm": "Japfa Comfeed Indonesia",
+     "sig": "2026-12-18",
+     "plan": {
+      "entry": 1275.0,
+      "sl": 1180.0,
+      "tp1": 1415.0,
+      "tp2": 1415.0,
+      "risk": 95.0,
+      "days": 10
+     },
+     "prob": 0.562
+    }
+   ],
+   "today": [
+    {
+     "k": "PANI",
+     "nm": "PANI",
+     "prob": 0.627,
+     "plan": {
+      "entry": 2260.0,
+      "sl": 1925.0,
+      "tp1": 2760.0,
+      "tp2": 2760.0,
+      "risk": 335.0,
+      "days": 10
+     }
+    },
+    {
+     "k": "MTEL",
+     "nm": "Dayamitra Telekomunikasi",
+     "prob": 0.601,
+     "plan": {
+      "entry": 210.0,
+      "sl": 182.0,
+      "tp1": 252.0,
+      "tp2": 252.0,
+      "risk": 28.0,
       "days": 10
      }
     },
     {
      "k": "JPFA",
      "nm": "Japfa Comfeed Indonesia",
-     "prob": 0.565,
+     "prob": 0.562,
      "plan": {
-      "entry": 1285.0,
-      "sl": 1185.0,
-      "tp1": 1430.0,
-      "tp2": 1430.0,
-      "risk": 100.0,
+      "entry": 1275.0,
+      "sl": 1180.0,
+      "tp1": 1415.0,
+      "tp2": 1415.0,
+      "risk": 95.0,
       "days": 10
      }
     }
@@ -2278,23 +2370,44 @@
     {
      "k": "JPFA",
      "nm": "Japfa Comfeed Indonesia",
+     "sig": "2026-12-18",
+     "prob": 0.562,
+     "status": "menunggu"
+    },
+    {
+     "k": "MTEL",
+     "nm": "Dayamitra Telekomunikasi",
+     "sig": "2026-12-18",
+     "prob": 0.601,
+     "status": "menunggu"
+    },
+    {
+     "k": "PANI",
+     "nm": "PANI",
+     "sig": "2026-12-18",
+     "prob": 0.627,
+     "status": "menunggu"
+    },
+    {
+     "k": "JPFA",
+     "nm": "Japfa Comfeed Indonesia",
      "sig": "2026-12-17",
      "prob": 0.565,
-     "status": "menunggu"
+     "status": "dilewati"
     },
     {
      "k": "PANI",
      "nm": "PANI",
      "sig": "2026-12-17",
      "prob": 0.595,
-     "status": "menunggu"
+     "status": "dilewati"
     },
     {
      "k": "MTEL",
      "nm": "Dayamitra Telekomunikasi",
      "sig": "2026-12-17",
      "prob": 0.612,
-     "status": "menunggu"
+     "status": "dilewati"
     },
     {
      "k": "JPFA",
@@ -2326,8 +2439,8 @@
      "entry_date": "2026-12-16",
      "fill": 230.0,
      "tp1_hit": false,
-     "pct": 2.21,
-     "last": 236.0
+     "pct": 9.17,
+     "last": 252.0
     },
     {
      "k": "BRPT",
@@ -2344,32 +2457,6 @@
      "sig": "2026-12-15",
      "prob": 0.581,
      "status": "dilewati"
-    },
-    {
-     "k": "MTEL",
-     "nm": "Dayamitra Telekomunikasi",
-     "sig": "2026-12-15",
-     "prob": 0.6,
-     "status": "dilewati"
-    },
-    {
-     "k": "JPFA",
-     "nm": "Japfa Comfeed Indonesia",
-     "sig": "2026-12-11",
-     "prob": 0.588,
-     "status": "berjalan",
-     "entry_date": "2026-12-14",
-     "fill": 1335.0,
-     "tp1_hit": false,
-     "pct": -4.15,
-     "last": 1285.0
-    },
-    {
-     "k": "MTEL",
-     "nm": "Dayamitra Telekomunikasi",
-     "sig": "2026-12-11",
-     "prob": 0.611,
-     "status": "dilewati"
     }
    ],
    "verdict": "data"
@@ -2379,11 +2466,11 @@
    "desc": "3 saham likuid acak per hari. Strategi yang tidak mengalahkan ini berarti tidak punya keunggulan.",
    "short": "Acak",
    "summary": {
-    "n_selesai": 58,
-    "n_berjalan": 11,
+    "n_selesai": 60,
+    "n_berjalan": 12,
     "n_menunggu": 3,
-    "win_rate": 34.5,
-    "avg": -1.61,
+    "win_rate": 35.0,
+    "avg": -1.6,
     "pf": 0.64
    },
    "log": [
@@ -3517,64 +3604,136 @@
       "risk": 350.0,
       "days": 10
      }
+    },
+    {
+     "k": "MYOR",
+     "nm": "Mayora Indah",
+     "sig": "2026-12-18",
+     "plan": {
+      "entry": 1495.0,
+      "sl": 1405.0,
+      "tp1": 1630.0,
+      "tp2": 1630.0,
+      "risk": 90.0,
+      "days": 10
+     }
+    },
+    {
+     "k": "BMRI",
+     "nm": "Bank Mandiri",
+     "sig": "2026-12-18",
+     "plan": {
+      "entry": 3890.0,
+      "sl": 3690.0,
+      "tp1": 4180.0,
+      "tp2": 4180.0,
+      "risk": 200.0,
+      "days": 10
+     }
+    },
+    {
+     "k": "RAJA",
+     "nm": "RAJA",
+     "sig": "2026-12-18",
+     "plan": {
+      "entry": 458.0,
+      "sl": 380.0,
+      "tp1": 575.0,
+      "tp2": 575.0,
+      "risk": 78.0,
+      "days": 10
+     }
     }
    ],
    "today": [
     {
-     "k": "TKIM",
-     "nm": "Pabrik Kertas Tjiwi Kimia",
+     "k": "MYOR",
+     "nm": "Mayora Indah",
      "plan": {
-      "entry": 4710.0,
-      "sl": 4280.0,
-      "tp1": 5375.0,
-      "tp2": 5375.0,
-      "risk": 430.0,
+      "entry": 1495.0,
+      "sl": 1405.0,
+      "tp1": 1630.0,
+      "tp2": 1630.0,
+      "risk": 90.0,
       "days": 10
      }
     },
     {
-     "k": "DKFT",
-     "nm": "DKFT",
+     "k": "BMRI",
+     "nm": "Bank Mandiri",
      "plan": {
-      "entry": 710.0,
-      "sl": 650.0,
-      "tp1": 800.0,
-      "tp2": 800.0,
-      "risk": 60.0,
+      "entry": 3890.0,
+      "sl": 3690.0,
+      "tp1": 4180.0,
+      "tp2": 4180.0,
+      "risk": 200.0,
       "days": 10
      }
     },
     {
-     "k": "ASII",
-     "nm": "Astra International",
+     "k": "RAJA",
+     "nm": "RAJA",
      "plan": {
-      "entry": 5575.0,
-      "sl": 5225.0,
-      "tp1": 6100.0,
-      "tp2": 6100.0,
-      "risk": 350.0,
+      "entry": 458.0,
+      "sl": 380.0,
+      "tp1": 575.0,
+      "tp2": 575.0,
+      "risk": 78.0,
       "days": 10
      }
     }
    ],
    "trades": [
     {
+     "k": "RAJA",
+     "nm": "RAJA",
+     "sig": "2026-12-18",
+     "status": "menunggu"
+    },
+    {
+     "k": "BMRI",
+     "nm": "Bank Mandiri",
+     "sig": "2026-12-18",
+     "status": "menunggu"
+    },
+    {
+     "k": "MYOR",
+     "nm": "Mayora Indah",
+     "sig": "2026-12-18",
+     "status": "menunggu"
+    },
+    {
      "k": "ASII",
      "nm": "Astra International",
      "sig": "2026-12-17",
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-18",
+     "fill": 5600.0,
+     "tp1_hit": false,
+     "pct": -0.4,
+     "last": 5600.0
     },
     {
      "k": "DKFT",
      "nm": "DKFT",
      "sig": "2026-12-17",
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-18",
+     "fill": 710.0,
+     "tp1_hit": false,
+     "pct": 1.71,
+     "last": 725.0
     },
     {
      "k": "TKIM",
      "nm": "Pabrik Kertas Tjiwi Kimia",
      "sig": "2026-12-17",
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-18",
+     "fill": 4730.0,
+     "tp1_hit": false,
+     "pct": -6.74,
+     "last": 4430.0
     },
     {
      "k": "HRTA",
@@ -3590,8 +3749,8 @@
      "entry_date": "2026-12-17",
      "fill": 3490.0,
      "tp1_hit": false,
-     "pct": -1.26,
-     "last": 3460.0
+     "pct": 1.89,
+     "last": 3570.0
     },
     {
      "k": "BDMN",
@@ -3601,8 +3760,8 @@
      "entry_date": "2026-12-17",
      "fill": 4720.0,
      "tp1_hit": false,
-     "pct": -1.67,
-     "last": 4660.0
+     "pct": 0.24,
+     "last": 4750.0
     },
     {
      "k": "CPIN",
@@ -3612,8 +3771,8 @@
      "entry_date": "2026-12-16",
      "fill": 2200.0,
      "tp1_hit": false,
-     "pct": -4.49,
-     "last": 2110.0
+     "pct": -5.85,
+     "last": 2080.0
     },
     {
      "k": "CTRA",
@@ -3623,8 +3782,8 @@
      "entry_date": "2026-12-16",
      "fill": 442.0,
      "tp1_hit": false,
-     "pct": -1.76,
-     "last": 436.0
+     "pct": -1.3,
+     "last": 438.0
     },
     {
      "k": "UNTR",
@@ -3633,39 +3792,6 @@
      "status": "dilewati",
      "entry_date": "2026-12-16",
      "fill": 25500.0
-    },
-    {
-     "k": "HRTA",
-     "nm": "HRTA",
-     "sig": "2026-12-15",
-     "status": "berjalan",
-     "entry_date": "2026-12-16",
-     "fill": 1360.0,
-     "tp1_hit": false,
-     "pct": -1.87,
-     "last": 1340.0
-    },
-    {
-     "k": "AVIA",
-     "nm": "Avia Avian",
-     "sig": "2026-12-11",
-     "status": "berjalan",
-     "entry_date": "2026-12-14",
-     "fill": 328.0,
-     "tp1_hit": false,
-     "pct": -2.84,
-     "last": 320.0
-    },
-    {
-     "k": "BUMI",
-     "nm": "BUMI",
-     "sig": "2026-12-11",
-     "status": "berjalan",
-     "entry_date": "2026-12-14",
-     "fill": 140.0,
-     "tp1_hit": false,
-     "pct": -9.69,
-     "last": 127.0
     }
    ],
    "verdict": "pembanding"
