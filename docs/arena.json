@@ -2327,22 +2327,9 @@
    ],
    "today": [
     {
-     "k": "PANI",
-     "nm": "PANI",
-     "prob": 0.627,
-     "plan": {
-      "entry": 2260.0,
-      "sl": 1925.0,
-      "tp1": 2760.0,
-      "tp2": 2760.0,
-      "risk": 335.0,
-      "days": 10
-     }
-    },
-    {
      "k": "MTEL",
      "nm": "Dayamitra Telekomunikasi",
-     "prob": 0.601,
+     "prob": 0.609,
      "plan": {
       "entry": 210.0,
       "sl": 182.0,
@@ -2353,9 +2340,22 @@
      }
     },
     {
+     "k": "PANI",
+     "nm": "PANI",
+     "prob": 0.607,
+     "plan": {
+      "entry": 2260.0,
+      "sl": 1925.0,
+      "tp1": 2760.0,
+      "tp2": 2760.0,
+      "risk": 335.0,
+      "days": 10
+     }
+    },
+    {
      "k": "JPFA",
      "nm": "Japfa Comfeed Indonesia",
-     "prob": 0.562,
+     "prob": 0.578,
      "plan": {
       "entry": 1275.0,
       "sl": 1180.0,
