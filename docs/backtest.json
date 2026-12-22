@@ -2,10 +2,10 @@
  "ready": true,
  "version": 2,
  "period": [
-  "2017-10-06",
-  "2026-12-18"
+  "2017-10-09",
+  "2026-12-21"
  ],
- "split_date": "2023-03-01",
+ "split_date": "2023-03-02",
  "fees": {
   "buy": 0.0015,
   "sell": 0.0025
@@ -60,7 +60,7 @@
    "expectancy": -0.79,
    "avg_R": -0.16,
    "profit_factor": 0.76,
-   "max_drawdown": -96.8,
+   "max_drawdown": -96.9,
    "avg_hold": 11.9,
    "total_return_1pct": -95.0
   },
@@ -140,16 +140,16 @@
    {
     "name": "Dekat support",
     "tinggi": {
-     "n": 1329,
+     "n": 1328,
      "win_rate": 36.1,
-     "expectancy": -0.65,
+     "expectancy": -0.66,
      "profit_factor": 0.8
     },
     "rendah": {
-     "n": 478,
-     "win_rate": 33.1,
-     "expectancy": -1.18,
-     "profit_factor": 0.67
+     "n": 479,
+     "win_rate": 33.2,
+     "expectancy": -1.16,
+     "profit_factor": 0.68
     }
    },
    {
@@ -225,7 +225,7 @@
     "label": "Pasar kuat (>60%)",
     "n": 275,
     "win_rate": 34.2,
-    "expectancy": -0.63,
+    "expectancy": -0.62,
     "profit_factor": 0.82
    }
   ],
@@ -234,8 +234,8 @@
     "label": "2017",
     "n": 61,
     "win_rate": 55.7,
-    "expectancy": 1.88,
-    "profit_factor": 1.93
+    "expectancy": 1.86,
+    "profit_factor": 1.92
    },
    {
     "label": "2018",
