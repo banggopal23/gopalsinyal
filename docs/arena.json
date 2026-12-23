@@ -4,10 +4,10 @@
   "min_selesai": 30,
   "min_pf": 1.3
  },
- "last_date": "2026-12-21",
+ "last_date": "2026-12-23",
  "market": {
-  "date": "2026-12-21",
-  "close": 5191.8,
+  "date": "2026-12-23",
+  "close": 5189.2,
   "above50": false,
   "above200": false
  },
@@ -81,7 +81,7 @@
    "summary": {
     "n_selesai": 5,
     "n_berjalan": 0,
-    "n_menunggu": 0,
+    "n_menunggu": 1,
     "win_rate": 40.0,
     "avg": -1.09,
     "pf": 0.47
@@ -242,10 +242,42 @@
       "risk": 60.0,
       "days": 10
      }
+    },
+    {
+     "k": "TMPO",
+     "nm": "TMPO",
+     "sig": "2026-12-23",
+     "plan": {
+      "entry": 187.0,
+      "sl": 147.0,
+      "tp1": 248.0,
+      "tp2": 248.0,
+      "risk": 40.0,
+      "days": 10
+     }
     }
    ],
-   "today": [],
+   "today": [
+    {
+     "k": "TMPO",
+     "nm": "TMPO",
+     "plan": {
+      "entry": 187.0,
+      "sl": 147.0,
+      "tp1": 248.0,
+      "tp2": 248.0,
+      "risk": 40.0,
+      "days": 10
+     }
+    }
+   ],
    "trades": [
+    {
+     "k": "TMPO",
+     "nm": "TMPO",
+     "sig": "2026-12-23",
+     "status": "menunggu"
+    },
     {
      "k": "SGER",
      "nm": "SGER",
@@ -335,17 +367,6 @@
      "fill": 985.0,
      "outcome": "Kedaluwarsa",
      "pct": -7.51
-    },
-    {
-     "k": "SGER",
-     "nm": "SGER",
-     "sig": "2026-11-06",
-     "status": "selesai",
-     "entry_date": "2026-11-09",
-     "exit_date": "2026-11-20",
-     "fill": 610.0,
-     "outcome": "Kedaluwarsa",
-     "pct": -2.04
     }
    ],
    "verdict": "data"
@@ -372,12 +393,12 @@
    "desc": "Saham yang baru masuk 10 terkuat (kenaikan 60 hari). Ditahan maks 20 hari.",
    "short": "Momentum",
    "summary": {
-    "n_selesai": 16,
-    "n_berjalan": 8,
+    "n_selesai": 17,
+    "n_berjalan": 7,
     "n_menunggu": 1,
-    "win_rate": 37.5,
-    "avg": -3.48,
-    "pf": 0.38
+    "win_rate": 41.2,
+    "avg": -3.26,
+    "pf": 0.39
    },
    "log": [
     {
@@ -925,28 +946,47 @@
       "risk": 330.0,
       "days": 20
      }
+    },
+    {
+     "k": "MYOR",
+     "nm": "Mayora Indah",
+     "sig": "2026-12-23",
+     "plan": {
+      "entry": 1495.0,
+      "sl": 1385.0,
+      "tp1": 2250.0,
+      "tp2": 2250.0,
+      "risk": 110.0,
+      "days": 20
+     }
     }
    ],
    "today": [
     {
-     "k": "BDMN",
-     "nm": "Bank Danamon",
+     "k": "MYOR",
+     "nm": "Mayora Indah",
      "plan": {
-      "entry": 4680.0,
-      "sl": 4350.0,
-      "tp1": 7025.0,
-      "tp2": 7025.0,
-      "risk": 330.0,
+      "entry": 1495.0,
+      "sl": 1385.0,
+      "tp1": 2250.0,
+      "tp2": 2250.0,
+      "risk": 110.0,
       "days": 20
      }
     }
    ],
    "trades": [
     {
+     "k": "MYOR",
+     "nm": "Mayora Indah",
+     "sig": "2026-12-23",
+     "status": "menunggu"
+    },
+    {
      "k": "BDMN",
      "nm": "Bank Danamon",
      "sig": "2026-12-21",
-     "status": "menunggu"
+     "status": "dilewati"
     },
     {
      "k": "INDF",
@@ -956,8 +996,8 @@
      "entry_date": "2026-12-21",
      "fill": 7375.0,
      "tp1_hit": false,
-     "pct": -1.76,
-     "last": 7275.0
+     "pct": -2.09,
+     "last": 7250.0
     },
     {
      "k": "ACES",
@@ -967,8 +1007,8 @@
      "entry_date": "2026-12-18",
      "fill": 372.0,
      "tp1_hit": false,
-     "pct": 1.75,
-     "last": 380.0
+     "pct": 0.68,
+     "last": 376.0
     },
     {
      "k": "HMSP",
@@ -996,8 +1036,8 @@
      "entry_date": "2026-12-16",
      "fill": 4760.0,
      "tp1_hit": false,
-     "pct": -2.08,
-     "last": 4680.0
+     "pct": -4.6,
+     "last": 4560.0
     },
     {
      "k": "DKFT",
@@ -1032,14 +1072,6 @@
      "tp1_hit": false,
      "pct": -5.36,
      "last": 670.0
-    },
-    {
-     "k": "DKFT",
-     "nm": "DKFT",
-     "sig": "2026-12-04",
-     "status": "dilewati",
-     "entry_date": "2026-12-07",
-     "fill": 750.0
     }
    ],
    "verdict": "data"
@@ -1050,7 +1082,7 @@
    "short": "AI",
    "summary": {
     "n_selesai": 20,
-    "n_berjalan": 3,
+    "n_berjalan": 5,
     "n_menunggu": 3,
     "win_rate": 35.0,
     "avg": -1.32,
@@ -2372,70 +2404,143 @@
       "days": 10
      },
      "prob": 0.565
+    },
+    {
+     "k": "PANI",
+     "nm": "PANI",
+     "sig": "2026-12-23",
+     "plan": {
+      "entry": 2450.0,
+      "sl": 2120.0,
+      "tp1": 2950.0,
+      "tp2": 2950.0,
+      "risk": 330.0,
+      "days": 10
+     },
+     "prob": 0.595
+    },
+    {
+     "k": "MAPI",
+     "nm": "Mitra Adiperkasa",
+     "sig": "2026-12-23",
+     "plan": {
+      "entry": 895.0,
+      "sl": 815.0,
+      "tp1": 1010.0,
+      "tp2": 1010.0,
+      "risk": 80.0,
+      "days": 10
+     },
+     "prob": 0.577
+    },
+    {
+     "k": "MTEL",
+     "nm": "Dayamitra Telekomunikasi",
+     "sig": "2026-12-23",
+     "plan": {
+      "entry": 214.0,
+      "sl": 188.0,
+      "tp1": 254.0,
+      "tp2": 254.0,
+      "risk": 26.0,
+      "days": 10
+     },
+     "prob": 0.562
     }
    ],
    "today": [
     {
-     "k": "MTEL",
-     "nm": "Dayamitra Telekomunikasi",
-     "prob": 0.594,
+     "k": "PANI",
+     "nm": "PANI",
+     "prob": 0.595,
      "plan": {
-      "entry": 216.0,
-      "sl": 189.0,
-      "tp1": 258.0,
-      "tp2": 258.0,
-      "risk": 27.0,
+      "entry": 2450.0,
+      "sl": 2120.0,
+      "tp1": 2950.0,
+      "tp2": 2950.0,
+      "risk": 330.0,
       "days": 10
      }
     },
     {
      "k": "MAPI",
      "nm": "Mitra Adiperkasa",
-     "prob": 0.591,
+     "prob": 0.577,
      "plan": {
       "entry": 895.0,
-      "sl": 810.0,
-      "tp1": 1020.0,
-      "tp2": 1020.0,
-      "risk": 85.0,
+      "sl": 815.0,
+      "tp1": 1010.0,
+      "tp2": 1010.0,
+      "risk": 80.0,
       "days": 10
      }
     },
     {
-     "k": "PANI",
-     "nm": "PANI",
-     "prob": 0.565,
+     "k": "MTEL",
+     "nm": "Dayamitra Telekomunikasi",
+     "prob": 0.562,
      "plan": {
-      "entry": 2470.0,
-      "sl": 2110.0,
-      "tp1": 3000.0,
-      "tp2": 3000.0,
-      "risk": 360.0,
+      "entry": 214.0,
+      "sl": 188.0,
+      "tp1": 254.0,
+      "tp2": 254.0,
+      "risk": 26.0,
       "days": 10
      }
     }
    ],
    "trades": [
     {
+     "k": "MTEL",
+     "nm": "Dayamitra Telekomunikasi",
+     "sig": "2026-12-23",
+     "prob": 0.562,
+     "status": "menunggu"
+    },
+    {
+     "k": "MAPI",
+     "nm": "Mitra Adiperkasa",
+     "sig": "2026-12-23",
+     "prob": 0.577,
+     "status": "menunggu"
+    },
+    {
+     "k": "PANI",
+     "nm": "PANI",
+     "sig": "2026-12-23",
+     "prob": 0.595,
+     "status": "menunggu"
+    },
+    {
      "k": "PANI",
      "nm": "PANI",
      "sig": "2026-12-21",
      "prob": 0.565,
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-22",
+     "fill": 2460.0,
+     "tp1_hit": false,
+     "pct": -0.81,
+     "last": 2450.0
     },
     {
      "k": "MAPI",
      "nm": "Mitra Adiperkasa",
      "sig": "2026-12-21",
      "prob": 0.591,
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-22",
+     "fill": 900.0,
+     "tp1_hit": false,
+     "pct": -0.96,
+     "last": 895.0
     },
     {
      "k": "MTEL",
      "nm": "Dayamitra Telekomunikasi",
      "sig": "2026-12-21",
      "prob": 0.594,
-     "status": "menunggu"
+     "status": "dilewati"
     },
     {
      "k": "JPFA",
@@ -2453,8 +2558,8 @@
      "entry_date": "2026-12-21",
      "fill": 212.0,
      "tp1_hit": false,
-     "pct": 1.49,
-     "last": 216.0
+     "pct": 0.54,
+     "last": 214.0
     },
     {
      "k": "PANI",
@@ -2485,27 +2590,6 @@
      "sig": "2026-12-17",
      "prob": 0.612,
      "status": "dilewati"
-    },
-    {
-     "k": "JPFA",
-     "nm": "Japfa Comfeed Indonesia",
-     "sig": "2026-12-16",
-     "prob": 0.534,
-     "status": "dilewati"
-    },
-    {
-     "k": "PANI",
-     "nm": "PANI",
-     "sig": "2026-12-16",
-     "prob": 0.581,
-     "status": "dilewati"
-    },
-    {
-     "k": "MTEL",
-     "nm": "Dayamitra Telekomunikasi",
-     "sig": "2026-12-16",
-     "prob": 0.586,
-     "status": "dilewati"
     }
    ],
    "verdict": "data"
@@ -2515,12 +2599,12 @@
    "desc": "3 saham likuid acak per hari. Strategi yang tidak mengalahkan ini berarti tidak punya keunggulan.",
    "short": "Acak",
    "summary": {
-    "n_selesai": 60,
-    "n_berjalan": 15,
+    "n_selesai": 61,
+    "n_berjalan": 17,
     "n_menunggu": 3,
-    "win_rate": 35.0,
-    "avg": -1.6,
-    "pf": 0.64
+    "win_rate": 36.1,
+    "avg": -1.56,
+    "pf": 0.65
    },
    "log": [
     {
@@ -3731,64 +3815,136 @@
       "risk": 1250.0,
       "days": 10
      }
+    },
+    {
+     "k": "PGEO",
+     "nm": "Pertamina Geothermal Energy",
+     "sig": "2026-12-23",
+     "plan": {
+      "entry": 795.0,
+      "sl": 735.0,
+      "tp1": 885.0,
+      "tp2": 885.0,
+      "risk": 60.0,
+      "days": 10
+     }
+    },
+    {
+     "k": "INDY",
+     "nm": "Indika Energy",
+     "sig": "2026-12-23",
+     "plan": {
+      "entry": 1430.0,
+      "sl": 1265.0,
+      "tp1": 1680.0,
+      "tp2": 1680.0,
+      "risk": 165.0,
+      "days": 10
+     }
+    },
+    {
+     "k": "TOBA",
+     "nm": "TOBA",
+     "sig": "2026-12-23",
+     "plan": {
+      "entry": 332.0,
+      "sl": 282.0,
+      "tp1": 406.0,
+      "tp2": 406.0,
+      "risk": 50.0,
+      "days": 10
+     }
     }
    ],
    "today": [
     {
-     "k": "HEAL",
-     "nm": "Medikaloka Hermina",
+     "k": "PGEO",
+     "nm": "Pertamina Geothermal Energy",
      "plan": {
-      "entry": 462.0,
-      "sl": 418.0,
-      "tp1": 530.0,
-      "tp2": 530.0,
-      "risk": 44.0,
+      "entry": 795.0,
+      "sl": 735.0,
+      "tp1": 885.0,
+      "tp2": 885.0,
+      "risk": 60.0,
       "days": 10
      }
     },
     {
-     "k": "PWON",
-     "nm": "Pakuwon Jati",
+     "k": "INDY",
+     "nm": "Indika Energy",
      "plan": {
-      "entry": 312.0,
-      "sl": 290.0,
-      "tp1": 344.0,
-      "tp2": 344.0,
-      "risk": 22.0,
+      "entry": 1430.0,
+      "sl": 1265.0,
+      "tp1": 1680.0,
+      "tp2": 1680.0,
+      "risk": 165.0,
       "days": 10
      }
     },
     {
-     "k": "SINI",
-     "nm": "SINI",
+     "k": "TOBA",
+     "nm": "TOBA",
      "plan": {
-      "entry": 7875.0,
-      "sl": 6625.0,
-      "tp1": 9750.0,
-      "tp2": 9750.0,
-      "risk": 1250.0,
+      "entry": 332.0,
+      "sl": 282.0,
+      "tp1": 406.0,
+      "tp2": 406.0,
+      "risk": 50.0,
       "days": 10
      }
     }
    ],
    "trades": [
     {
+     "k": "TOBA",
+     "nm": "TOBA",
+     "sig": "2026-12-23",
+     "status": "menunggu"
+    },
+    {
+     "k": "INDY",
+     "nm": "Indika Energy",
+     "sig": "2026-12-23",
+     "status": "menunggu"
+    },
+    {
+     "k": "PGEO",
+     "nm": "Pertamina Geothermal Energy",
+     "sig": "2026-12-23",
+     "status": "menunggu"
+    },
+    {
      "k": "SINI",
      "nm": "SINI",
      "sig": "2026-12-21",
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-22",
+     "fill": 7950.0,
+     "tp1_hit": false,
+     "pct": 14.07,
+     "last": 9100.0
     },
     {
      "k": "PWON",
      "nm": "Pakuwon Jati",
      "sig": "2026-12-21",
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-22",
+     "fill": 314.0,
+     "tp1_hit": false,
+     "pct": -1.04,
+     "last": 312.0
     },
     {
      "k": "HEAL",
      "nm": "Medikaloka Hermina",
      "sig": "2026-12-21",
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-22",
+     "fill": 462.0,
+     "tp1_hit": false,
+     "pct": -1.7,
+     "last": 456.0
     },
     {
      "k": "RAJA",
@@ -3798,8 +3954,8 @@
      "entry_date": "2026-12-21",
      "fill": 460.0,
      "tp1_hit": false,
-     "pct": 0.47,
-     "last": 464.0
+     "pct": -2.57,
+     "last": 450.0
     },
     {
      "k": "BMRI",
@@ -3820,8 +3976,8 @@
      "entry_date": "2026-12-21",
      "fill": 1500.0,
      "tp1_hit": false,
-     "pct": -3.4,
-     "last": 1455.0
+     "pct": -0.73,
+     "last": 1495.0
     },
     {
      "k": "ASII",
@@ -3842,8 +3998,8 @@
      "entry_date": "2026-12-18",
      "fill": 710.0,
      "tp1_hit": false,
-     "pct": 2.42,
-     "last": 730.0
+     "pct": -0.4,
+     "last": 710.0
     },
     {
      "k": "TKIM",
@@ -3853,35 +4009,7 @@
      "entry_date": "2026-12-18",
      "fill": 4730.0,
      "tp1_hit": false,
-     "pct": -2.94,
-     "last": 4610.0
-    },
-    {
-     "k": "HRTA",
-     "nm": "HRTA",
-     "sig": "2026-12-16",
-     "status": "dilewati"
-    },
-    {
-     "k": "INCO",
-     "nm": "Vale Indonesia",
-     "sig": "2026-12-16",
-     "status": "berjalan",
-     "entry_date": "2026-12-17",
-     "fill": 3490.0,
-     "tp1_hit": false,
-     "pct": 1.03,
-     "last": 3540.0
-    },
-    {
-     "k": "BDMN",
-     "nm": "Bank Danamon",
-     "sig": "2026-12-16",
-     "status": "berjalan",
-     "entry_date": "2026-12-17",
-     "fill": 4720.0,
-     "tp1_hit": false,
-     "pct": -1.25,
+     "pct": -1.46,
      "last": 4680.0
     }
    ],
