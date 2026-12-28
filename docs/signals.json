@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-25 23:54 WIB",
- "last_data_date": "2026-12-23",
+ "generated": "2026-12-29 03:23 WIB",
+ "last_data_date": "2026-12-28",
  "demo": false,
  "scanned": 382,
- "passed_filter": 44,
+ "passed_filter": 0,
  "min_score": 70,
  "valid_days": 20,
  "stocks": [],
