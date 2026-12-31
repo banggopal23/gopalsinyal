@@ -4,10 +4,10 @@
   "min_selesai": 30,
   "min_pf": 1.3
  },
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "market": {
-  "date": "2026-12-29",
-  "close": 5120.6,
+  "date": "2026-12-30",
+  "close": 5151.5,
   "above50": false,
   "above200": false
  },
@@ -267,8 +267,8 @@
      "entry_date": "2026-12-28",
      "fill": 189.0,
      "tp1_hit": false,
-     "pct": 1.72,
-     "last": 193.0
+     "pct": -0.4,
+     "last": 189.0
     },
     {
      "k": "SGER",
@@ -1003,28 +1003,47 @@
       "risk": 105.0,
       "days": 20
      }
+    },
+    {
+     "k": "JSMR",
+     "nm": "Jasa Marga",
+     "sig": "2026-12-30",
+     "plan": {
+      "entry": 2850.0,
+      "sl": 2620.0,
+      "tp1": 4280.0,
+      "tp2": 4280.0,
+      "risk": 230.0,
+      "days": 20
+     }
     }
    ],
    "today": [
     {
-     "k": "MYOR",
-     "nm": "Mayora Indah",
+     "k": "JSMR",
+     "nm": "Jasa Marga",
      "plan": {
-      "entry": 1500.0,
-      "sl": 1395.0,
-      "tp1": 2250.0,
-      "tp2": 2250.0,
-      "risk": 105.0,
+      "entry": 2850.0,
+      "sl": 2620.0,
+      "tp1": 4280.0,
+      "tp2": 4280.0,
+      "risk": 230.0,
       "days": 20
      }
     }
    ],
    "trades": [
     {
+     "k": "JSMR",
+     "nm": "Jasa Marga",
+     "sig": "2026-12-30",
+     "status": "menunggu"
+    },
+    {
      "k": "MYOR",
      "nm": "Mayora Indah",
      "sig": "2026-12-29",
-     "status": "menunggu"
+     "status": "dilewati"
     },
     {
      "k": "TMPO",
@@ -1042,8 +1061,8 @@
      "entry_date": "2026-12-29",
      "fill": 790.0,
      "tp1_hit": false,
-     "pct": -1.67,
-     "last": 780.0
+     "pct": -2.3,
+     "last": 775.0
     },
     {
      "k": "HMSP",
@@ -1087,8 +1106,8 @@
      "entry_date": "2026-12-18",
      "fill": 372.0,
      "tp1_hit": false,
-     "pct": 1.21,
-     "last": 378.0
+     "pct": 0.68,
+     "last": 376.0
     },
     {
      "k": "HMSP",
@@ -1107,17 +1126,6 @@
      "nm": "Perusahaan Gas Negara",
      "sig": "2026-12-15",
      "status": "dilewati"
-    },
-    {
-     "k": "BDMN",
-     "nm": "Bank Danamon",
-     "sig": "2026-12-15",
-     "status": "berjalan",
-     "entry_date": "2026-12-16",
-     "fill": 4760.0,
-     "tp1_hit": false,
-     "pct": -2.92,
-     "last": 4640.0
     }
    ],
    "verdict": "data"
@@ -1128,7 +1136,7 @@
    "short": "AI",
    "summary": {
     "n_selesai": 21,
-    "n_berjalan": 4,
+    "n_berjalan": 7,
     "n_menunggu": 3,
     "win_rate": 33.3,
     "avg": -1.65,
@@ -2576,70 +2584,148 @@
       "days": 10
      },
      "prob": 0.557
+    },
+    {
+     "k": "BRMS",
+     "nm": "Bumi Resources Minerals",
+     "sig": "2026-12-30",
+     "plan": {
+      "entry": 214.0,
+      "sl": 176.0,
+      "tp1": 270.0,
+      "tp2": 270.0,
+      "risk": 38.0,
+      "days": 10
+     },
+     "prob": 0.565
+    },
+    {
+     "k": "PANI",
+     "nm": "PANI",
+     "sig": "2026-12-30",
+     "plan": {
+      "entry": 2490.0,
+      "sl": 2180.0,
+      "tp1": 2950.0,
+      "tp2": 2950.0,
+      "risk": 310.0,
+      "days": 10
+     },
+     "prob": 0.555
+    },
+    {
+     "k": "JPFA",
+     "nm": "Japfa Comfeed Indonesia",
+     "sig": "2026-12-30",
+     "plan": {
+      "entry": 1240.0,
+      "sl": 1155.0,
+      "tp1": 1365.0,
+      "tp2": 1365.0,
+      "risk": 85.0,
+      "days": 10
+     },
+     "prob": 0.554
     }
    ],
    "today": [
     {
      "k": "BRMS",
      "nm": "Bumi Resources Minerals",
-     "prob": 0.562,
+     "prob": 0.565,
      "plan": {
       "entry": 214.0,
-      "sl": 175.0,
-      "tp1": 272.0,
-      "tp2": 272.0,
-      "risk": 39.0,
+      "sl": 176.0,
+      "tp1": 270.0,
+      "tp2": 270.0,
+      "risk": 38.0,
+      "days": 10
+     }
+    },
+    {
+     "k": "PANI",
+     "nm": "PANI",
+     "prob": 0.555,
+     "plan": {
+      "entry": 2490.0,
+      "sl": 2180.0,
+      "tp1": 2950.0,
+      "tp2": 2950.0,
+      "risk": 310.0,
       "days": 10
      }
     },
     {
      "k": "JPFA",
      "nm": "Japfa Comfeed Indonesia",
-     "prob": 0.561,
+     "prob": 0.554,
      "plan": {
-      "entry": 1245.0,
-      "sl": 1160.0,
-      "tp1": 1370.0,
-      "tp2": 1370.0,
+      "entry": 1240.0,
+      "sl": 1155.0,
+      "tp1": 1365.0,
+      "tp2": 1365.0,
       "risk": 85.0,
-      "days": 10
-     }
-    },
-    {
-     "k": "BSDE",
-     "nm": "Bumi Serpong Damai",
-     "prob": 0.557,
-     "plan": {
-      "entry": 376.0,
-      "sl": 352.0,
-      "tp1": 412.0,
-      "tp2": 412.0,
-      "risk": 24.0,
       "days": 10
      }
     }
    ],
    "trades": [
     {
+     "k": "JPFA",
+     "nm": "Japfa Comfeed Indonesia",
+     "sig": "2026-12-30",
+     "prob": 0.554,
+     "status": "menunggu"
+    },
+    {
+     "k": "PANI",
+     "nm": "PANI",
+     "sig": "2026-12-30",
+     "prob": 0.555,
+     "status": "menunggu"
+    },
+    {
+     "k": "BRMS",
+     "nm": "Bumi Resources Minerals",
+     "sig": "2026-12-30",
+     "prob": 0.565,
+     "status": "menunggu"
+    },
+    {
      "k": "BSDE",
      "nm": "Bumi Serpong Damai",
      "sig": "2026-12-29",
      "prob": 0.557,
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-30",
+     "fill": 376.0,
+     "tp1_hit": false,
+     "pct": -0.93,
+     "last": 374.0
     },
     {
      "k": "JPFA",
      "nm": "Japfa Comfeed Indonesia",
      "sig": "2026-12-29",
      "prob": 0.561,
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-30",
+     "fill": 1250.0,
+     "tp1_hit": false,
+     "pct": -1.2,
+     "last": 1240.0
     },
     {
      "k": "BRMS",
      "nm": "Bumi Resources Minerals",
      "sig": "2026-12-29",
      "prob": 0.562,
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-30",
+     "fill": 212.0,
+     "tp1_hit": false,
+     "pct": 0.54,
+     "last": 214.0
     },
     {
      "k": "MAPI",
@@ -2684,37 +2770,6 @@
      "sig": "2026-12-23",
      "prob": 0.595,
      "status": "dilewati"
-    },
-    {
-     "k": "PANI",
-     "nm": "PANI",
-     "sig": "2026-12-21",
-     "prob": 0.565,
-     "status": "berjalan",
-     "entry_date": "2026-12-22",
-     "fill": 2460.0,
-     "tp1_hit": false,
-     "pct": 1.23,
-     "last": 2500.0
-    },
-    {
-     "k": "MAPI",
-     "nm": "Mitra Adiperkasa",
-     "sig": "2026-12-21",
-     "prob": 0.591,
-     "status": "berjalan",
-     "entry_date": "2026-12-22",
-     "fill": 900.0,
-     "tp1_hit": false,
-     "pct": 0.16,
-     "last": 905.0
-    },
-    {
-     "k": "MTEL",
-     "nm": "Dayamitra Telekomunikasi",
-     "sig": "2026-12-21",
-     "prob": 0.594,
-     "status": "dilewati"
     }
    ],
    "verdict": "data"
@@ -2724,12 +2779,12 @@
    "desc": "3 saham likuid acak per hari. Strategi yang tidak mengalahkan ini berarti tidak punya keunggulan.",
    "short": "Acak",
    "summary": {
-    "n_selesai": 66,
-    "n_berjalan": 17,
+    "n_selesai": 67,
+    "n_berjalan": 19,
     "n_menunggu": 3,
-    "win_rate": 36.4,
-    "avg": -1.45,
-    "pf": 0.68
+    "win_rate": 35.8,
+    "avg": -1.66,
+    "pf": 0.64
    },
    "log": [
     {
@@ -4057,64 +4112,136 @@
       "risk": 28.0,
       "days": 10
      }
+    },
+    {
+     "k": "PWON",
+     "nm": "Pakuwon Jati",
+     "sig": "2026-12-30",
+     "plan": {
+      "entry": 316.0,
+      "sl": 296.0,
+      "tp1": 346.0,
+      "tp2": 346.0,
+      "risk": 20.0,
+      "days": 10
+     }
+    },
+    {
+     "k": "TINS",
+     "nm": "Timah",
+     "sig": "2026-12-30",
+     "plan": {
+      "entry": 2740.0,
+      "sl": 2470.0,
+      "tp1": 3140.0,
+      "tp2": 3140.0,
+      "risk": 270.0,
+      "days": 10
+     }
+    },
+    {
+     "k": "BBRI",
+     "nm": "Bank Rakyat Indonesia",
+     "sig": "2026-12-30",
+     "plan": {
+      "entry": 3060.0,
+      "sl": 2910.0,
+      "tp1": 3290.0,
+      "tp2": 3290.0,
+      "risk": 150.0,
+      "days": 10
+     }
     }
    ],
    "today": [
     {
-     "k": "AMRT",
-     "nm": "Sumber Alfaria Trijaya",
+     "k": "PWON",
+     "nm": "Pakuwon Jati",
      "plan": {
-      "entry": 1055.0,
-      "sl": 980.0,
-      "tp1": 1170.0,
-      "tp2": 1170.0,
-      "risk": 75.0,
+      "entry": 316.0,
+      "sl": 296.0,
+      "tp1": 346.0,
+      "tp2": 346.0,
+      "risk": 20.0,
       "days": 10
      }
     },
     {
-     "k": "HRTA",
-     "nm": "HRTA",
+     "k": "TINS",
+     "nm": "Timah",
      "plan": {
-      "entry": 1285.0,
-      "sl": 1165.0,
-      "tp1": 1460.0,
-      "tp2": 1460.0,
-      "risk": 120.0,
+      "entry": 2740.0,
+      "sl": 2470.0,
+      "tp1": 3140.0,
+      "tp2": 3140.0,
+      "risk": 270.0,
       "days": 10
      }
     },
     {
-     "k": "EMTK",
-     "nm": "Elang Mahkota Teknologi",
+     "k": "BBRI",
+     "nm": "Bank Rakyat Indonesia",
      "plan": {
-      "entry": 228.0,
-      "sl": 200.0,
-      "tp1": 270.0,
-      "tp2": 270.0,
-      "risk": 28.0,
+      "entry": 3060.0,
+      "sl": 2910.0,
+      "tp1": 3290.0,
+      "tp2": 3290.0,
+      "risk": 150.0,
       "days": 10
      }
     }
    ],
    "trades": [
     {
+     "k": "BBRI",
+     "nm": "Bank Rakyat Indonesia",
+     "sig": "2026-12-30",
+     "status": "menunggu"
+    },
+    {
+     "k": "TINS",
+     "nm": "Timah",
+     "sig": "2026-12-30",
+     "status": "menunggu"
+    },
+    {
+     "k": "PWON",
+     "nm": "Pakuwon Jati",
+     "sig": "2026-12-30",
+     "status": "menunggu"
+    },
+    {
      "k": "EMTK",
      "nm": "Elang Mahkota Teknologi",
      "sig": "2026-12-29",
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-30",
+     "fill": 228.0,
+     "tp1_hit": false,
+     "pct": -0.4,
+     "last": 228.0
     },
     {
      "k": "HRTA",
      "nm": "HRTA",
      "sig": "2026-12-29",
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-30",
+     "fill": 1280.0,
+     "tp1_hit": false,
+     "pct": 1.55,
+     "last": 1305.0
     },
     {
      "k": "AMRT",
      "nm": "Sumber Alfaria Trijaya",
      "sig": "2026-12-29",
-     "status": "menunggu"
+     "status": "berjalan",
+     "entry_date": "2026-12-30",
+     "fill": 1055.0,
+     "tp1_hit": false,
+     "pct": -0.4,
+     "last": 1055.0
     },
     {
      "k": "KLBF",
@@ -4124,8 +4251,8 @@
      "entry_date": "2026-12-29",
      "fill": 790.0,
      "tp1_hit": false,
-     "pct": -1.67,
-     "last": 780.0
+     "pct": -2.3,
+     "last": 775.0
     },
     {
      "k": "ULTJ",
@@ -4135,8 +4262,8 @@
      "entry_date": "2026-12-29",
      "fill": 1985.0,
      "tp1_hit": false,
-     "pct": 1.36,
-     "last": 2020.0
+     "pct": 1.87,
+     "last": 2030.0
     },
     {
      "k": "SMGR",
@@ -4146,8 +4273,8 @@
      "entry_date": "2026-12-29",
      "fill": 1375.0,
      "tp1_hit": false,
-     "pct": -1.49,
-     "last": 1360.0
+     "pct": -2.22,
+     "last": 1350.0
     },
     {
      "k": "TOBA",
@@ -4161,12 +4288,12 @@
      "k": "INDY",
      "nm": "Indika Energy",
      "sig": "2026-12-23",
-     "status": "berjalan",
+     "status": "selesai",
      "entry_date": "2026-12-28",
+     "exit_date": "2026-12-30",
      "fill": 1440.0,
-     "tp1_hit": false,
-     "pct": -9.78,
-     "last": 1305.0
+     "outcome": "SL",
+     "pct": -15.33
     },
     {
      "k": "PGEO",
@@ -4178,39 +4305,6 @@
      "tp1_hit": false,
      "pct": -1.03,
      "last": 790.0
-    },
-    {
-     "k": "SINI",
-     "nm": "SINI",
-     "sig": "2026-12-21",
-     "status": "selesai",
-     "entry_date": "2026-12-22",
-     "exit_date": "2026-12-28",
-     "fill": 7950.0,
-     "outcome": "TP2",
-     "pct": 22.24
-    },
-    {
-     "k": "PWON",
-     "nm": "Pakuwon Jati",
-     "sig": "2026-12-21",
-     "status": "berjalan",
-     "entry_date": "2026-12-22",
-     "fill": 314.0,
-     "tp1_hit": false,
-     "pct": -0.4,
-     "last": 314.0
-    },
-    {
-     "k": "HEAL",
-     "nm": "Medikaloka Hermina",
-     "sig": "2026-12-21",
-     "status": "berjalan",
-     "entry_date": "2026-12-22",
-     "fill": 462.0,
-     "tp1_hit": false,
-     "pct": -3.43,
-     "last": 448.0
     }
    ],
    "verdict": "pembanding"
